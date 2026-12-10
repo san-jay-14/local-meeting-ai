@@ -27,6 +27,7 @@ A CS undergrad who knows React but not AI or audio set out to build a local-firs
 | D11 | Hindi chosen for the Tamil-or-Hindi fixture | A clean, verifiable Hindi source was found. A Tamil LibriVox reading is available if the owner prefers it. |
 | D12 | `05-noisy` is real cafe noise mixed into clean speech by software | No recording of speech in a noisy room was available. It is a fair noise-robustness test but not the same thing, and it is labelled that way. |
 | D13 | Work in progress is committed as "step X.Y (partial)" while the box stays unticked | The protocol only says to commit on a pass, but leaving a dirty tree for hours is worse. The box is ticked only when every check passes. |
+| D14 | Push the nested `meeting-memory/` repo to the existing GitHub remote, as branch `main` | That repo holds the whole project history. Pushing the outer repo would only have recorded `meeting-memory/` as an opaque embedded repo and lost the commits. |
 
 ## Log
 
@@ -66,6 +67,8 @@ A CS undergrad who knows React but not AI or audio set out to build a local-firs
 - No speech-recognition numbers exist yet. WER, RTF and memory all start in step 0.4 and later.
 
 **Step 0.3 closed.** The owner listened to about 10 seconds of each fixture and confirmed all six are the right kind of audio. The box is ticked and the numbers are in `docs/RESULTS.md`. The step took one failed check, one resumed download and one change of who sources the audio, and ended with every check passing.
+
+**First push to GitHub.** The owner asked to push everything. The remote (`san-jay-14/local-meeting-ai`) was empty and public, and belonged to the outer folder's repo, while the real project history lives in the nested `meeting-memory/` repo. Decision: push the nested repo's history to that remote (D14). Its default branch name was `master`, so it was renamed to `main`. Before pushing we checked what would go public: 38 tracked files, no audio or model weights, and commits authored with the GitHub noreply address, so no personal email. The outer folder's untracked copy of the original design doc was not pushed (it duplicates `docs/DESIGN.md`).
 
 **Where we are:** steps 0.1, 0.2 and 0.3 are done. Next: step 0.4, lab pages for audio basics and for why heavy work belongs in a worker. That is the first step that touches the browser and the first real speech-recognition run.
 
