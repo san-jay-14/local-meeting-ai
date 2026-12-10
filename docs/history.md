@@ -65,10 +65,12 @@ A CS undergrad who knows React but not AI or audio set out to build a local-firs
 - Converting that file with ffmpeg took about 3 seconds.
 - No speech-recognition numbers exist yet. WER, RTF and memory all start in step 0.4 and later.
 
-**Where we are:** steps 0.1 and 0.2 are done. Step 0.3 is waiting on the owner's 10-second listen to each fixture. Next after that: lab pages for audio basics and for why work belongs in a worker.
+**Step 0.3 closed.** The owner listened to about 10 seconds of each fixture and confirmed all six are the right kind of audio. The box is ticked and the numbers are in `docs/RESULTS.md`. The step took one failed check, one resumed download and one change of who sources the audio, and ended with every check passing.
+
+**Where we are:** steps 0.1, 0.2 and 0.3 are done. Next: step 0.4, lab pages for audio basics and for why heavy work belongs in a worker. That is the first step that touches the browser and the first real speech-recognition run.
 
 ## Open questions
-- Are the six fixtures the right kind of audio? (the owner's check for step 0.3)
+- ~~Are the six fixtures the right kind of audio?~~ Yes, confirmed by the owner (step 0.3).
 - Can the owner correct Hindi by ear for step 0.10, or should the fixture switch to Tamil?
 - Is `04-two-person` too one-sided to test speaker separation later?
 
