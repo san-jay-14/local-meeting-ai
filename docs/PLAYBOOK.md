@@ -16,7 +16,7 @@ Type `next` in Claude Code. It does the first unchecked step, explains it, runs 
 
 ### Phase 0: Models (go or no-go)
 - [x] 0.1 Scaffold and headers
-- [ ] 0.2 WER function
+- [x] 0.2 WER function
 - [ ] 0.3 Fixtures
 - [ ] 0.4 Labs 01 and 02: audio basics, and why workers
 - [ ] 0.5 RPC wrapper
