@@ -19,7 +19,7 @@ When he types **next**:
 4. Do only that step. Nothing extra.
 5. Show the code, then explain it (see "Explaining"). 
 6. Run every [auto] check yourself and show the real output. For every [you] check, tell the owner exactly what to do (under 5 minutes) and what to report back, then wait.
-7. All checks pass: tick the box in PLAYBOOK.md, add any measured numbers to docs/RESULTS.md, commit as `step X.Y: <title>`. Say "Step X.Y done. Type next."
+7. All checks pass: tick the box in PLAYBOOK.md, add any measured numbers to docs/RESULTS.md, update docs/history.md (what was done, bugs, decisions, pivots, measured numbers; record failures as plainly as successes), commit as `step X.Y: <title>`. Say "Step X.Y done. Type next."
 8. A check fails: fix it, at most twice. Then explain honestly what is wrong and what the options are, with one recommendation. Never tick a failing step. Never weaken, delete or skip a check to make it pass.
 9. Last step of a phase is the gate. If the gate fails, STOP. Do not start the next phase. Report the numbers and recommend one way forward.
 
