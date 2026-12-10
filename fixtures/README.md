@@ -31,3 +31,20 @@ node scripts/to-pcm.mjs fixtures/long-90min.m4a
 ```
 
 This writes `fixtures/long-90min.f32` next to the input. That file is git-ignored too.
+
+## Where the current files came from
+All from archive.org, downloaded and cut with ffmpeg. They are test data only and stay on this machine (git-ignored).
+
+| File | Source item on archive.org | What was done |
+|---|---|---|
+| `01-clear-en.mp3` | `adventures_holmes`, LibriVox, "The Adventures of Sherlock Holmes", chapter 3 | 5 min, starting at 1:30 |
+| `02-indian-en.m4a` | `lec-14-block-replacement-techniques-write-strategy-n-gg-uq-fr-xis`, NPTEL IIT Guwahati, "Tutorial 8 - Cache Optimization in gem5" | Audio track only, full 5 min |
+| `03-ta-or-hi.mp3` | `dosakhiyan_2512_librivox`, LibriVox, Hindi, "Do Sakhiyan" by Premchand, chapter 1 | Whole chapter, 5 min 52 s |
+| `04-two-person.mp3` | `BEALEArthur`, US Navy oral-history interview with Arthur G. Beale | 6 min, starting at 2:00 |
+| `05-noisy.mp3` | Speech from `adventures_holmes` chapter 3 (4 min from 15:00) mixed with `aporee_38746_44264`, Perth Airport cafe ambience | Both loudness-matched, then the noise lowered 10 dB so speech is about 10 dB louder |
+| `long-90min.mp3` | `adventures_holmes` chapter 1 (65 min) joined with the first 30 min of chapter 5 | 95 min total |
+
+Caveats:
+- `05-noisy` is a recording of real cafe noise mixed in by software, not speech recorded in a noisy room.
+- `04-two-person` is an interview. The interviewer may speak much less than the other person.
+- `03-ta-or-hi` is Hindi. Tamil is available on LibriVox (for example `tiruppavai_nr_librivox`) if you prefer it.
